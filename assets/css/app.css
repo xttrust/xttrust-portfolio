@@ -21,6 +21,7 @@
     --border-neon: rgba(255, 0, 110, 0.4);
     
     /* Spectacular Gradients */
+    --gradient-text: linear-gradient(135deg, var(--accent-electric), #C4A6FF);  /* Gradient-filled text */
     --gradient-cosmic: linear-gradient(135deg, 
         #0B0F19 0%, 
         #1A1D29 25%, 
